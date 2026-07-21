@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speed Auto Industries | Automotive Electrical Switches</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+   <header>
+      <div class="header-inner">
+        <div class="logo-box" onclick="goToHome()">
+          <div class="logo-mark">
+            <span class="logo-script">Speed</span>
+            <span class="logo-reg">&reg;</span>
+          </div>
+          <div class="logo-text">
+            <span class="logo-main">Speed Auto Industries</span>
+            <span class="logo-sub">Manufacturing &amp; Supply of Switches, Relays &amp; Fuse Boxes</span>
+            <span class="iso-badge">ISO 9001:2015 Certified</span>
+          </div>
+        </div>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" onclick="toggleMenu()">&#9776; Menu</button>
+        <nav id="mainNav">
+          <a href="index.html" class="nav-link"><strong>Home</strong><span>Back to home</span></a>
+          <a href="about.html" class="nav-link active"><strong>About Us</strong><span>Know about us</span></a>
+          <a href="products.html" class="nav-link"><strong>Products</strong><span>What we make</span></a>
+          <a href="SPEED CAT 2024.pdf" class="nav-link"><strong>E-Catalog</strong><span>Go digital</span></a>
+          <a href="contact.html" class="nav-link"><strong>Contact</strong><span>Reach us</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-inner">
+          <div class="hero-left">
+            <p class="hero-eyebrow">ISO 9001:2003 Certified Manufacturer</p>
+            <h1 class="hero-h1">
+              <span class="line-muted">Premium Quality</span>
+              <span class="line-accent">Speed</span><br />
+              Combination<br />
+              Switches
+            </h1>
+            <p class="hero-desc">
+              23+ years of manufacturing excellence in switches, relays, fuse
+              boxes and complete electrical solutions for automobiles. Trusted
+              by India's leading OEMs.
+            </p>
+            <div class="hero-ctas">
+              <a href="products.html" class="btn-primary"
+                >Explore Products &#8594;</a
+              >
+              <a href="SPEED CAT 2024.pdf" class="btn-outline"><strong>E-Catalog</strong></a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <div class="hero-stat-num">70+</div>
+                <div class="hero-stat-label">Products</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">23+</div>
+                <div class="hero-stat-label">Years</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">20+</div>
+                <div class="hero-stat-label">Categories</div>
+              </div>
+              <div>
+                <div class="hero-stat-num">100%</div>
+                <div class="hero-stat-label">ISO Quality</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-right">
+            <div class="product-showcase">
+              <span class="showcase-label">Featured Products</span>
+
+              <div class="slides-container">
+                <div class="slide-item active" data-index="0">
+                  <img src="4.png" alt="Combination Switches" />
+                </div>
+                <div class="slide-item" data-index="1">
+                  <img src="sp14.jpg" alt="Rocker Switches" />
+                </div>
+                <div class="slide-item" data-index="2">
+                  <img src="sp10.jpg" alt="Hazard Warning Switches" />
+                </div>
+                <div class="slide-item" data-index="3">
+                  <img src="sp40.jpg" alt="Relays & Holders" />
+                </div>
+                <div class="slide-item" data-index="4">
+                  <img src="sp14.jpg" alt="Automotive Cables" />
+                </div>
+                <div class="slide-item" data-index="5">
+                  <img src="SP 3.jpg" alt="Power Window Switches" />
+                </div>
+                <div class="slide-item" data-index="6">
+                  <img src="6.jpeg" alt="Thermostats" />
+                </div>
+              </div>
+
+              <div class="slide-nav">
+                <button class="slide-arrow" onclick="prevSlide()">
+                  &#8592;
+                </button>
+                <div class="slide-dots" id="slideDots"></div>
+                <span class="slide-counter"
+                  ><span id="slideNum">1</span> / 7</span
+                >
+                <button class="slide-arrow" onclick="nextSlide()">
+                  &#8594;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ─── FEATURES ─── -->
+      <div class="features-bg">
+        <div class="section">
+          <div class="section-header-row">
+            <div>
+              <p class="section-label">Why Choose Us</p>
+              <h2 class="section-h2">
+                Built on <span>Trust</span> &amp; Precision
+              </h2>
+            </div>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">&#9889;</div>
+              <h3>ISO Certified Quality</h3>
+              <p>
+                Every product meets ISO 9001:2003 standards with strict quality
+                control at each production stage.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">&#127981;</div>
+              <h3>Advanced Manufacturing</h3>
+              <p>
+                State-of-the-art New Delhi facility with modern tooling,
+                precision machinery and latest production technology.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">&#128664;</div>
+              <h3>70+ Product Range</h3>
+              <p>
+                Complete electrical solutions across 70+ categories for all
+                vehicle types — cars, SUVs, trucks and buses.
+              </p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon">&#129309;</div>
+              <h3>OEM Trusted Partner</h3>
+              <p>
+                Preferred supplier leading
+                Indian and international.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── PRODUCT CATEGORIES ─── -->
+      <div class="section">
+        <div class="section-header-row">
+          <div>
+            <p class="section-label">What We Make</p>
+            <h2 class="section-h2">Our Product <span>Categories</span></h2>
+            <p class="section-sub">
+              From simple sensors to complex combination switches — complete
+              electrical solutions for every vehicle
+            </p>
+          </div>
+          <a href="products.html" class="btn-outline" style="flex-shrink: 0"
+            >View All &#8594;</a
+          >
+        </div>
+
+        <div class="category-grid">
+          <a href="products.html#combination-switches" class="category-card">
+            <div class="cat-image">
+              <img src="sp10.jpg" alt="Combination Switches" />
+            </div>
+          </a>
+          <a href="products.html#rocker-switches" class="category-card">
+            <div class="cat-image">
+              <img src="6.jpeg" alt="Battery Switches" />
+            </div>
+          </a>
+          <a href="products.html#hazard-switches" class="category-card">
+            <div class="cat-image">
+              <img src="sp29.jpg" alt="Hazard Warning Switches" />
+            </div>
+          </a>
+          <a href="products.html#relays" class="category-card">
+            <div class="cat-image">
+              <img src="sp43.jpg" alt="Relays & Holders" />
+            </div>
+          </a>
+          <a href="products.html#cables" class="category-card">
+            <div class="cat-image">
+              <img src="sp39.jpg" alt="Automotive Cables" />
+            </div>
+          </a>
+          <a href="products.html#power-window-switches" class="category-card">
+            <div class="cat-image">
+              <img src="sp15.jpg" alt="Power Window Switches" />
+            </div>
+           
+          </a>
+          <a href="products.html#ac-blower-switches" class="category-card">
+            <div class="cat-image">
+              <img src="sp29.jpg" alt="AC Blower Switches" />
+            </div>
+          </a>
+          <a href="products.html#thermostats" class="category-card">
+            <div class="cat-image">
+              <img src="sp30.jpg" alt="Thermostats" />
+            </div>
+          </a>
+        </div>
+
+        <div class="more-products">
+          <a href="products.html" class="btn-primary"
+            >Browse All 70+ Products &#8594;</a
+          >
+        </div>
+      </div>
+      <div class="section">
+        <div class="section-header-row">
+          <div>
+            <p class="section-label">Our Strength</p>
+            <h2 class="section-h2">
+              3 Decades of <span>Engineering</span> Excellence
+            </h2>
+          </div>
+        </div>
+        <div class="why-grid">
+          <div class="why-item">
+            <div class="why-icon">&#127942;</div>
+            <div>
+              <h4>Market Leadership</h4>
+              <p>
+                Leading supplier to since 2003. Proven quality delivered at scale for 23+ years.
+              </p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">&#128300;</div>
+            <div>
+              <h4>R&amp;D Driven Innovation</h4>
+              <p>
+                In-house testing lab with rigorous endurance, vibration and
+                temperature cycling tests on every product batch.
+              </p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">&#128230;</div>
+            <div>
+              <h4>On-Time Delivery</h4>
+              <p>
+                Robust supply chain with buffer stock ensuring zero downtime for
+                your production line — always delivered on schedule.
+              </p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">&#127758;</div>
+            <div>
+              <h4>Export Ready</h4>
+              <p>
+                Products meeting international standards, exported to South
+                Asia, Middle East and Africa with full documentation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ─── CTA BANNER ─── -->
+      <div class="cta-banner-wrap">
+        <div class="cta-banner">
+          <div>
+            <h3>Ready to Source <span>Premium Components?</span></h3>
+            <p>
+              Get a custom quote or download our full product catalog with 500+
+              part numbers
+            </p>
+          </div>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn-primary">Get a Quote &#8594;</a>
+            <a href="ecatalog.html" class="btn-outline">Download Catalog</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">SPEED<sup>®</sup> Auto Industries</p>
+            <p class="footer-desc">
+              Leading manufacturer of automotive electrical switches, relays
+              &amp; fuse boxes with 23+ years of excellence in quality and
+              innovation. ISO 9001:2003 Certified &mdash; Noida, India.
+            </p>
+            <div class="footer-badges">
+              <span class="footer-badge">ISO 9001:2015</span>
+              <span class="footer-badge">Made in India</span>
+              <span class="footer-badge">Since 2003</span>
+            </div>
+          </div>
+          <div>
+            <p class="footer-h">Quick Links</p>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="SPEED CAT 2024.pdf">E-Catalog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-h">Contact Info</p>
+
+            <div class="footer-contact-item">
+              <span class="icon">&#128205;</span>
+              <p>
+                Plot No.-7 (31-V-2), Street No. 4,<br />
+                Anand Parbat Industrial Area,<br />
+                New Delhi - 110005 Code : 07
+              </p>
+            </div>
+
+            <div class="footer-contact-item">
+              <span class="icon">&#128222;</span>
+              <p>+91 83838 96763 <br> +91 75030 81149</p>
+            </div>
+
+            <div class="footer-contact-item">
+              <span class="icon">&#9993;</span>
+              <p>
+                <a
+                  href="mailto:ajay_3180@yahoo.com"
+                  style="color: var(--white-mute); text-decoration: none"
+                >
+                  ajay_3180@yahoo.com
+                </a>
+              </p>
+            </div>
+
+            <div class="footer-contact-item">
+              <span class="icon">🧾</span>
+              <p>GSTIN: 07OELPS2876P1Z3</p>
+            </div>
+          </div>
+          <div>
+            <p class="footer-h">Newsletter</p>
+            <p
+              style="
+                font-size: 0.8rem;
+                color: var(--white-mute);
+                margin-bottom: 0.8rem;
+                line-height: 1.6;
+              "
+            >
+              Stay updated with new products and industry news
+            </p>
+            <div class="newsletter-form">
+              <input
+                class="newsletter-input"
+                type="email"
+                placeholder="Enter your email address"
+              />
+              <button class="newsletter-btn">Subscribe Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Speed<sup>®</sup> Auto Industries &nbsp;|&nbsp; All Rights Reserved
+          </p>
+          <div style="display: flex; gap: 1.5rem">
+            <div style="display: flex; gap: 1.5rem">
+              <a href="privacy-policy.html">Privacy Policy</a>
+              <a href="terms.html">Terms of Use</a>
+              <a href="contact.html">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
